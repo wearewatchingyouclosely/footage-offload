@@ -1,0 +1,160 @@
+{
+ "blockdevices": [
+  {
+   "name": "loop0",
+   "path": "/dev/loop0",
+   "type": "loop",
+   "tran": null,
+   "rm": false,
+   "ro": false,
+   "fstype": "swap",
+   "label": "origin:rpi-swap",
+   "uuid": null,
+   "size": 369098752,
+   "mountpoint": null,
+   "model": null,
+   "serial": null
+  },
+  {
+   "name": "sda",
+   "path": "/dev/sda",
+   "type": "disk",
+   "tran": "usb",
+   "rm": true,
+   "ro": false,
+   "fstype": null,
+   "label": null,
+   "uuid": null,
+   "size": 0,
+   "mountpoint": null,
+   "model": "SD/MMC",
+   "serial": "SERIAL-SDA"
+  },
+  {
+   "name": "sdb",
+   "path": "/dev/sdb",
+   "type": "disk",
+   "tran": "usb",
+   "rm": true,
+   "ro": false,
+   "fstype": null,
+   "label": null,
+   "uuid": null,
+   "size": 63864569856,
+   "mountpoint": null,
+   "model": "SD/MMC/MS/MSPRO",
+   "serial": "SERIAL-SDB",
+   "children": [
+    {
+     "name": "sdb1",
+     "path": "/dev/sdb1",
+     "type": "part",
+     "tran": null,
+     "rm": true,
+     "ro": false,
+     "fstype": "exfat",
+     "label": null,
+     "uuid": "B98B-3457",
+     "size": 63847792640,
+     "mountpoint": "/media/pi/B98B-3457",
+     "model": null,
+     "serial": null
+    }
+   ]
+  },
+  {
+   "name": "sdc",
+   "path": "/dev/sdc",
+   "type": "disk",
+   "tran": "usb",
+   "rm": true,
+   "ro": false,
+   "fstype": null,
+   "label": null,
+   "uuid": null,
+   "size": 250450280448,
+   "mountpoint": null,
+   "model": "SanDisk 3.2Gen1",
+   "serial": "SERIAL-SDC",
+   "children": [
+    {
+     "name": "sdc1",
+     "path": "/dev/sdc1",
+     "type": "part",
+     "tran": null,
+     "rm": true,
+     "ro": false,
+     "fstype": "exfat",
+     "label": "256GB",
+     "uuid": "F6A9-9C7A",
+     "size": 250448183296,
+     "mountpoint": "/media/pi/256GB",
+     "model": null,
+     "serial": null
+    }
+   ]
+  },
+  {
+   "name": "mmcblk0",
+   "path": "/dev/mmcblk0",
+   "type": "disk",
+   "tran": "mmc",
+   "rm": false,
+   "ro": false,
+   "fstype": null,
+   "label": null,
+   "uuid": null,
+   "size": 31266439168,
+   "mountpoint": null,
+   "model": null,
+   "serial": "SERIAL-MMCBLK0",
+   "children": [
+    {
+     "name": "mmcblk0p1",
+     "path": "/dev/mmcblk0p1",
+     "type": "part",
+     "tran": "mmc",
+     "rm": false,
+     "ro": false,
+     "fstype": "vfat",
+     "label": "bootfs",
+     "uuid": "1DA6-28D3",
+     "size": 536870912,
+     "mountpoint": "/boot/firmware",
+     "model": null,
+     "serial": null
+    },
+    {
+     "name": "mmcblk0p2",
+     "path": "/dev/mmcblk0p2",
+     "type": "part",
+     "tran": "mmc",
+     "rm": false,
+     "ro": false,
+     "fstype": "ext4",
+     "label": "rootfs",
+     "uuid": "20ab114f-58a4-4e36-89d5-325964119e7b",
+     "size": 30721179648,
+     "mountpoint": "/",
+     "model": null,
+     "serial": null
+    }
+   ]
+  },
+  {
+   "name": "zram0",
+   "path": "/dev/zram0",
+   "type": "disk",
+   "tran": null,
+   "rm": false,
+   "ro": false,
+   "fstype": "swap",
+   "label": "zram0",
+   "uuid": "6ccbe2b1-ee19-4712-974d-17f2fea0abd0",
+   "size": 369098752,
+   "mountpoint": "[SWAP]",
+   "model": null,
+   "serial": null
+  }
+ ]
+}

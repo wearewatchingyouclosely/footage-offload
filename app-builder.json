@@ -1,0 +1,34 @@
+{
+  "app_name": "Footage Offload",
+  "package_name": "footage-offload",
+  "version": "0.1.0",
+  "description": "Copy camera SD cards to a USB backup drive, sorted by day, verified",
+  "store": {
+    "summary": "Back up camera SD cards to a USB drive, sorted by day, SHA-256 verified",
+    "description": "Plug a camera card (via a USB reader) and a USB backup drive into the CardputerZero, press Enter. Footage Offload copies DCIM into Footage/<day>/ on the drive, checks every file (size and SHA-256 re-read), never writes to the card, never overwrites, and picks up where it left off if a card is pulled.\n\nKeys: Enter copy, R rescan, E eject, ESC stop, hold ESC to quit.",
+    "categories": [
+      "System Tools"
+    ],
+    "screenshots": [
+      "screenshots/listing-1.png",
+      "screenshots/listing-2.png"
+    ],
+    "icon": "assets/store/icon.png",
+    "license": "MIT",
+    "source_repo": "https://github.com/wearewatchingyouclosely/footage-offload",
+    "author": {
+      "github": "wearewatchingyouclosely",
+      "display_name": "WAWYC"
+    },
+    "share_code": "FOOT",
+    "permissions": {
+      "camera": false,
+      "microphone": false,
+      "imu": false,
+      "network": false,
+      "additional_hardware": true,
+      "background_service": false,
+      "external_display": false
+    }
+  }
+}
