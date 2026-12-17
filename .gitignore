@@ -153,7 +153,7 @@ TODO
 *.mp4
 
 # Device demo videos (phone recordings): kept locally, not in git
-demo/
+screenshots/*.mp4
 # Local planning notes (personal paths), not part of the public repo
 PLAN.md
 NEW_SESSION_PROMPT.md

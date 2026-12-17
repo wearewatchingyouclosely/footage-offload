@@ -61,6 +61,6 @@ Simulator: point `FO_SIM_CARD` and `FO_SIM_DRIVE` at two folders (the card folde
   test over SSH, run it via `systemd-run --user --wait --pipe ...` with `XDG_RUNTIME_DIR=/run/user/1000`.
 
 ## Demo video
-`demo/2026-12-16_device_demo_IMG_7544.mp4`: phone video of the real device running 0.1.0 with the USB-C hub
+`screenshots/2026-12-16_device_demo_IMG_7544.mp4`: phone video of the real device running 0.1.0 with the USB-C hub
 (19.7 s, 720p, 6.4 MB, no location metadata). The store's first-release review needs a phone video like this
 (a framebuffer capture is not accepted). Kept out of git (`.gitignore`).
